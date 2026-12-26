@@ -1,2 +1,0 @@
-# OX-TECH-
-Un portfolio 
